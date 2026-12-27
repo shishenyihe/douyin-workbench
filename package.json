@@ -1,0 +1,12 @@
+{
+  "name": "douyin-workbench",
+  "version": "1.1.0",
+  "description": "抖音工作台（Douyin Workbench）：整合视频/图集/音频/弹幕下载、画质解锁与播放增强、视频过滤、布局净化、关注直播管理与收藏夹全能管理器",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "GPL-3.0-or-later"
+}

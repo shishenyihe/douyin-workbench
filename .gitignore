@@ -1,0 +1,17 @@
+# Local dependencies and test output
+node_modules/
+coverage/
+*.log
+
+# Local configuration and editor files
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+dist/douyin-workbench.local.user.js
+
+# Account data exported by the userscript
+douyin_*.csv
+douyin_*.json
